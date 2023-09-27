@@ -1,0 +1,2 @@
+- https://www.javatips.net/api/gaiandb-master/java/Asset/ClientTools/com/ibm/gaiandb/tools/SQLRunner.java
+- Review how dbeaver does it!
